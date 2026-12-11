@@ -1,5 +1,8 @@
 # Release Notes
 
+## 1.5.2 (12-11-2026)
+- Fix: In Page Builder edit mode, the **Edit Menu Widgets** button is no longer hidden behind the cookie consent bar or the newsletter popup, so merchants can always find and click it. Shoppers see no change.
+
 ## 1.5.1 (10-30-2026)
 - Fix: Clicking **Load More** on category, brand and search pages no longer makes the page jump. The space for the next page is filled with placeholder cards (grey image box, name and price bars) the moment the button is clicked, and the products drop into that space when they arrive, so the pagination and footer stay where they are. Layout shift for the Load More click went from 0.44 to under 0.02 on mobile, well below Google's 0.1 limit. Load More works the same as before for shoppers. See [Infinite products loading](./usage.md#infinite-products-loading).
 - Fix: On mobile, the product details no longer jump down when the product image gallery loads late on a slow connection — its space is reserved in advance. Layout shift on the product page went from 0.38 to 0.01.
